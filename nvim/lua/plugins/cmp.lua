@@ -14,7 +14,10 @@ return {
 				nerd_font_variant = 'mono'
 			},
 
-			completion = { documentation = { auto_show = false } },
+			completion = {
+				documentation = { auto_show = false },
+				accept = { resolve_timeout_ms = 1000 },
+			},
 
 			sources = {
 				default = { 'lsp', 'path', 'snippets', 'buffer' },
