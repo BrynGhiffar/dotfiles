@@ -69,7 +69,7 @@ hl.env("SSH_AUTH_SOCK", (os.getenv("XDG_RUNTIME_DIR") or "") .. "/ssh-agent.sock
 hl.config({
     input = {
         kb_layout  = "us",
-        kb_variant = "",
+        kb_variant = "altgr-intl",
         kb_model   = "",
         kb_options = "",
         kb_rules   = "",

@@ -7,8 +7,7 @@ return {
 	},
 	config = function()
 		require("nvim-tree").setup {
-			git = { ignore = false },
-			filters = { dotfiles = false, },
+			filters = { dotfiles = false, git_ignored = false, },
 			live_filter = {
 				always_show_folders = false,
 			},

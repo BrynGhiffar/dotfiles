@@ -1,6 +1,6 @@
 return {
 	'nvim-lualine/lualine.nvim',
-	requires = { 'nvim-tree/nvim-web-devicons', opt = true },
+	dependencies = { 'nvim-tree/nvim-web-devicons' },
 	config = function()
 		local theme = require("catppuccin.utils.lualine")("mocha")
 		require("lualine").setup({

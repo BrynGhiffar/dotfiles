@@ -102,11 +102,16 @@ return {
 			})
 			-- DiagnosticVirtualTextError xxx cterm=italic gui=italic guifg=#f38ba9
 			vim.api.nvim_set_hl(0, 'DiagnosticVirtualTextError', { bg = "#ff0000"})
-			local lspconfig = require('lspconfig')
-			for server, config in pairs(opts.servers) do
-				config.capabilities = require('blink.cmp')
-					.get_lsp_capabilities(config.capabilities)
-				lspconfig[server].setup(config)
+			-- Completion capabilities for every server, provided by blink.cmp
+			vim.lsp.config('*', {
+				capabilities = require('blink.cmp').get_lsp_capabilities(),
+			})
+			for server, server_opts in pairs(opts.servers) do
+				if opts.setup[server] then
+					opts.setup[server](nil, server_opts)
+				end
+				vim.lsp.config(server, server_opts)
+				vim.lsp.enable(server)
 			end
 		end,
 	},
