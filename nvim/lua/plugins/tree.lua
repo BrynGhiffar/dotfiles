@@ -24,7 +24,7 @@ return {
 			view = {
 				centralize_selection = true,
 				signcolumn = 'yes',
-				width = 30,
+				width = 100,
 			}
 		}
 	end,

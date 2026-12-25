@@ -29,13 +29,8 @@ local tailwindcss = {
 
 return {
 	{
-		'nvim-java/nvim-java',
-		config = false,
-		dependencies = {
-			{
-				"neovim/nvim-lspconfig",
-			}
-		}
+		"mfussenegger/nvim-jdtls",
+		ft = "java",
 	},
 	{
 		"neovim/nvim-lspconfig",
