@@ -30,7 +30,7 @@ local tailwindcss = {
 return {
 	{
 		"mfussenegger/nvim-jdtls",
-		ft = "java",
+		ft = "java", -- Java LSP is started from ftplugin/java.lua, not the servers loop
 	},
 	{
 		"neovim/nvim-lspconfig",
@@ -41,7 +41,6 @@ return {
 				clangd = {},
 				ts_ls = ts_ls,
 				lua_ls = lua_ls,
-				jdtls = {},
 				nushell = {},
 				tailwindcss = tailwindcss,
 				gopls = {
@@ -53,9 +52,6 @@ return {
 				}
 			},
 			setup = {
-				jdtls = function()
-					require("java").setup({})
-				end,
 				tailwindcss = function(_, opts)
 				  opts.filetypes = opts.filetypes or {}
 
