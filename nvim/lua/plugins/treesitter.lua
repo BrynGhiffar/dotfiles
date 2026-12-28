@@ -6,7 +6,7 @@ return {
   config = function()
     -- Install parsers (no-op when already installed).
     -- Replaces the old ensure_installed from nvim-treesitter.configs.
-    require("nvim-treesitter").install({ "nu", "java", "go", "wgsl", "qmljs" })
+    require("nvim-treesitter").install({ "nu", "java", "go", "wgsl", "qmljs", "markdown", "markdown_inline" })
 
     -- Enable tree-sitter highlighting (replaces the old highlight module).
     vim.api.nvim_create_autocmd("FileType", {
