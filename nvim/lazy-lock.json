@@ -10,13 +10,14 @@
   "mason.nvim": { "branch": "main", "commit": "2a6940af80375532e5e9e7c1f2fc6319a1b7a69d" },
   "nvim-autopairs": { "branch": "master", "commit": "f44225babc62e66ab77e4a9ab3af5223cbe518e4" },
   "nvim-jdtls": { "branch": "master", "commit": "6e9d953f0b82bccdb834cfde0e893f3119c22592" },
-  "nvim-lspconfig": { "branch": "master", "commit": "f8af3741eff36b4034edcf7f624e461ce3e0d055" },
+  "nvim-lspconfig": { "branch": "master", "commit": "82a7c21e36349252857e12188f991c0316d1fa9e" },
   "nvim-surround": { "branch": "main", "commit": "2e93e154de9ff326def6480a4358bfc149d5da2c" },
-  "nvim-tree.lua": { "branch": "master", "commit": "d0b8d652d3a776a29b09f9c14f87717e455c52f6" },
-  "nvim-treesitter": { "branch": "main", "commit": "cfd7088c943132deed5676f2f41721d2f63b40f7" },
-  "nvim-web-devicons": { "branch": "master", "commit": "a4ae0b8c865d28e45eb364168ec0548cc54ab82b" },
+  "nvim-tree.lua": { "branch": "master", "commit": "12d3a7d657a188177cba6009ce9537401b75c1c6" },
+  "nvim-treesitter": { "branch": "main", "commit": "3ca18ed2ea06d79102f9996e06551a5af2ec1814" },
+  "nvim-web-devicons": { "branch": "master", "commit": "1058ecdb7f3b6395dd464b02581ee0e4b1ff44d9" },
   "plenary.nvim": { "branch": "master", "commit": "74b06c6c75e4eeb3108ec01852001636d85a932b" },
   "suda.vim": { "branch": "master", "commit": "c492741b4679b3cdd4d9e34138209784e061d916" },
   "telescope.nvim": { "branch": "master", "commit": "5255aa27c422de944791318024167ad5d40aad20" },
+  "treesj": { "branch": "main", "commit": "7ab2432ad90ea6eaa2aef21d9a445b1c8f193bdf" },
   "trouble.nvim": { "branch": "main", "commit": "2013559c707ee997a205b29fb21cdde058bb9ad7" }
 }
